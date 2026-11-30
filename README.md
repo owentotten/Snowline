@@ -1,0 +1,8 @@
+Snowline – NOAA Weather Data Reflection
+Owen Totten
+Which NOAA dataset(s) and cloud tools were used?
+For Snowline, I used weather forecast data from NOAA’s National Weather Service (NWS) API. The application uses location-based forecasts to evaluate potential snowmaking conditions at different ski resorts. I used temperature and humidity data to estimate wet-bulb temperatures. I developed the application in Visual Studio using ASP.NET MVC and C# and used GitHub to store the source code online. Resort information is stored locally in a JSON file.
+By using NOAA weather data, what did you learn?
+One of the main things I learned was how to take weather data from an API and use it for something other than displaying a basic forecast. When it comes to snowmaking, the outside temperature is not the only thing that matters. Humidity also plays a major role in determining whether conditions are good enough to make snow. Using wet-bulb temperatures gives a better idea of when a ski resort might be able to make snow. I also learned how to incorporate forecast data into an MVC application based on a location selected by the user.
+Were you able to utilize any entrepreneurial opportunities?
+Yes. Snowline uses weather data to give users a snowmaking outlook instead of just showing them the weather forecast. I think this could be useful for both ski resorts and skiers. Resorts could use an application like this to help plan when to make snow, while skiers could use it to get a better idea of which resorts may have favorable snowmaking conditions. In the future, the application could be expanded to recommend resorts, provide snowmaking alerts, or suggest potential ski trips based on forecasted conditions.
