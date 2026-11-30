@@ -1,0 +1,11 @@
+@model Resort
+@{
+    ViewData["Title"] = "Delete resort";
+}
+<a class="back" asp-action="Index">← All resorts</a>
+<form class="panel form-panel" asp-action="Delete" asp-route-id="@Model.Id" method="post">
+    <h1 class="h2">Delete @Model.Name?</h1>
+    <p>This removes the resort and its saved settings from Snowline.</p>
+    <button class="btn btn-danger" type="submit">Delete resort</button>
+    <a class="btn btn-link" asp-action="Index">Cancel</a>
+</form>

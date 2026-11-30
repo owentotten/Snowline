@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --ink: #10263c;
+    --muted: #506579;
+    --accent: #1658a5;
+    --line: #d9e4ed;
+}
+
+body { background: #eef4f9; color: var(--ink); font-family: Inter, system-ui, sans-serif; }
+a { color: var(--accent); }
+.container { max-width: 1120px; }
+.site-header { background: #fff; border-bottom: 1px solid var(--line); }
+.topbar { min-height: 64px; display: flex; align-items: center; justify-content: space-between; }
+.topbar a { font-weight: 600; text-decoration: none; }
+.brand { font-size: 1.35rem; color: var(--ink); letter-spacing: -.04em; }
+.brand span { color: var(--accent); }
+.page { padding-block: 2rem 4rem; }
+.masthead {
+    border-radius: 1.3rem;
+    padding: clamp(1.75rem, 6vw, 4rem);
+    background: linear-gradient(115deg, #10263c, #184977 80%, #286094);
+    color: #fff;
+}
+.masthead h1 { font-size: clamp(2.3rem, 5vw, 4.3rem); max-width: 13ch; font-weight: 800; letter-spacing: -.065em; }
+.masthead p { color: #d9e9f7; max-width: 36rem; margin-block: 1rem 1.5rem; }
+.btn { font-weight: 600; border-radius: .55rem; }
+.btn-primary { background: var(--accent); border-color: var(--accent); }
+.count { color: var(--muted); font-size: .85rem; margin-left: .5rem; }
+.resort-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 285px), 1fr)); gap: 1rem; }
+.panel { background: #fff; border: 1px solid var(--line); border-radius: 1rem; padding: 1.5rem; }
+.location { color: var(--muted); margin-bottom: .4rem; font-size: .9rem; }
+.card-actions { display: flex; gap: 1rem; margin-top: 1rem; font-size: .9rem; }
+.back { display: inline-block; margin-bottom: 1rem; }
+.form-panel { max-width: 620px; }
+.form-panel h1 { margin-bottom: 1.25rem; }
+.outlook-header { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: space-between; align-items: center; }
+.outlook-header h1 { font-weight: 800; letter-spacing: -.045em; }
+.summary { color: #135545; }
+.table th, .table td { padding: .75rem; white-space: nowrap; }
+.outlook { display: inline-block; border-radius: 2rem; padding: .25rem .6rem; background: #eef2f7; color: #374e65; font-size: .8rem; }
+.outlook.favorable { background: #dff4e9; color: #135545; }
+a:focus-visible, button:focus-visible { outline: 3px solid #1682db; outline-offset: 3px; }

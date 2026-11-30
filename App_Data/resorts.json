@@ -1,0 +1,34 @@
+[
+  {
+    "Id": "00000000-0000-0000-0000-000000000001",
+    "Name": "Killington",
+    "Location": "Killington, Vermont",
+    "Latitude": 43.6264,
+    "Longitude": -72.7963,
+    "ThresholdF": 28
+  },
+  {
+    "Id": "00000000-0000-0000-0000-000000000002",
+    "Name": "Sunday River",
+    "Location": "Newry, Maine",
+    "Latitude": 44.4734,
+    "Longitude": -70.8569,
+    "ThresholdF": 29
+  },
+  {
+    "Id": "00000000-0000-0000-0000-000000000003",
+    "Name": "Copper Mountain",
+    "Location": "Copper Mountain, Colorado",
+    "Latitude": 39.5019,
+    "Longitude": -106.1544,
+    "ThresholdF": 28
+  },
+  {
+    "Id": "4d1dacf7-712d-413b-ad28-e7dcc11dc277",
+    "Name": "Seven Springs",
+    "Location": "Seven Springs, PA",
+    "Latitude": 40.0221,
+    "Longitude": -79.2938,
+    "ThresholdF": 28
+  }
+]

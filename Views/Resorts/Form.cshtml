@@ -1,0 +1,45 @@
+@model Resort
+@{
+    var editing = Model.Id != Guid.Empty;
+    var action = editing ? "Edit" : "Create";
+    ViewData["Title"] = editing ? "Edit resort" : "Add resort";
+}
+<a class="back" asp-action="Index">← All resorts</a>
+<form class="panel form-panel" asp-action="@action" asp-route-id="@(editing ? Model.Id : (Guid?)null)" method="post">
+    <h1 class="h2">@ViewData["Title"]</h1>
+    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+    <div class="mb-3">
+        <label asp-for="Name" class="form-label"></label>
+        <input asp-for="Name" class="form-control" placeholder="Killington" />
+        <span asp-validation-for="Name" class="text-danger"></span>
+    </div>
+    <div class="mb-3">
+        <label asp-for="Location" class="form-label"></label>
+        <input asp-for="Location" class="form-control" placeholder="Killington, Vermont" />
+        <span asp-validation-for="Location" class="text-danger"></span>
+    </div>
+    <div class="row">
+        <div class="col-sm mb-3">
+            <label asp-for="Latitude" class="form-label"></label>
+            <input asp-for="Latitude" class="form-control" type="number" step="any" placeholder="43.6264" />
+            <span asp-validation-for="Latitude" class="text-danger"></span>
+        </div>
+        <div class="col-sm mb-3">
+            <label asp-for="Longitude" class="form-label"></label>
+            <input asp-for="Longitude" class="form-control" type="number" step="any" placeholder="-72.7963" />
+            <span asp-validation-for="Longitude" class="text-danger"></span>
+        </div>
+    </div>
+    <p class="form-text">Use decimal coordinates for a location covered by NOAA’s National Weather Service.</p>
+    <div class="mb-4">
+        <label asp-for="ThresholdF" class="form-label"></label>
+        <input asp-for="ThresholdF" class="form-control" />
+        <span asp-validation-for="ThresholdF" class="text-danger"></span>
+    </div>
+    <button class="btn btn-primary" type="submit">@(editing ? "Save changes" : "Add resort")</button>
+    <a class="btn btn-link" asp-action="Index">Cancel</a>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
